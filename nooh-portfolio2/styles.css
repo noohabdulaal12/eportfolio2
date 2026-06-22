@@ -18,20 +18,25 @@
     --link2: lightgreen;
 }
 
+#theme-toggle {
+    border: none;
+}
+
 html {
     scrollbar-gutter: stable;
     scroll-behavior: smooth;
 }
 
 section {
-    scroll-margin-top: 3rem;
+    scroll-margin-top: 10rem;
 }
 
 body {
     background-color: var(--bg-color);
     overflow-wrap: break-word;
-    display: grid;
-    grid-template-columns: 0.05fr 0.95fr;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     min-height: 100vh;
     max-width: 100vw;
     min-width: 100vw;
@@ -40,22 +45,16 @@ body {
 .navrows {
     display: flex;
     position: fixed;
-    left: 0;
-    top: 0;
-    visibility: hidden;
-    flex-direction: column;
-}
-
-.visible {
-    visibility: visible;
-}
-
-.navrows:hover {
-    visibility: visible;
-}
-
-#projectssec {
-    display: none;
+    z-index: 100;
+    border: 0.2rem solid var(--text-color);
+    background-color: var(--bg-color);
+    width: 100vw;
+    max-width: 100vw;
+    flex-wrap: wrap;
+    height: fit-content;
+    align-items: center;
+    column-gap: 1rem;
+    justify-content: center;
 }
 
 a,
@@ -65,7 +64,6 @@ a:active,
 button,
 button:active,
 .navitems {
-    border: 0.2rem solid var(--text-color);
     background-color: var(--bg-color);
     padding: 0.3rem;
     color: var(--link);
@@ -77,7 +75,6 @@ button:active,
     max-height: fit-content;
     max-width: 10vw;
     min-width: fit-content;
-    border-radius: 1rem;
 }
 
 a:hover,
@@ -95,17 +92,20 @@ main {
     max-width: 85vw;
     min-width: 85vw;
     overflow: hidden; 
-    margin-left: 10vw;
+    margin-top: 15vh;
+    scroll-margin-top: 20vh;
 }
 
 h1, h2 {
-    color: var(--link)
+    color: var(--link);
+    max-width: 85vw;
 }
 
 p {
     color: var(--text-color);
     font-weight: 550;
     font-size: large;
+    max-width: 85vw;
 }
 
 .card {
@@ -145,6 +145,7 @@ footer {
     row-gap: 1rem;
     grid-column: span 2;
     max-width: 100vw;
+    scroll-margin-top: 0;
 }
 
 .intro {
@@ -152,6 +153,21 @@ footer {
     max-width: 40rem;
     gap: 1rem;
     flex-direction: column;
+    align-items: center;
+}
+
+#projectssec {
+    display: none;
+    position: absolute;
+}
+
+.sections {
+    display: flex;
+    max-width: 25rem;
+    gap: 2rem;
+    column-gap: 5rem;
+    flex-direction: column;
+    align-items: center;
 }
 
 .intro2 {
@@ -174,6 +190,14 @@ footer {
     height: 30rem;
     object-fit: scale-down;
     border: none;
+}
+
+.images2 {
+    width: 20rem;
+    height: 20rem;
+    object-fit: scale-down;
+    border: none;
+    margin: 1rem;
 }
 
 .imageshow {
