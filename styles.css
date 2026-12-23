@@ -159,9 +159,10 @@ p {
 }
 
 .photo-img {
-  width: 128px;
-  height: 128px;
-  border-radius: 50%;
+  max-width: 128px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
   object-fit: contain;
   background: #ffffff;
   border: 2px solid var(--accent);
