@@ -2,47 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://noohabdulaal.com/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://noohabdulaal.com/cv.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://noohabdulaal.com/about.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://noohabdulaal.com/cv.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://noohabdulaal.com/projects/spending-manager.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://noohabdulaal.com/projects/ai-threat-detection.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
+    <loc>https://noohabdulaal.com/projects/olist-logistics-ml.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://noohabdulaal.com/projects/python-ai-project-2.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
+    <loc>https://noohabdulaal.com/projects/store-sales-ai.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://noohabdulaal.com/projects/webmaker.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://noohabdulaal.com/projects/courses-helper.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://noohabdulaal.com/projects/movie-review.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
