@@ -104,7 +104,9 @@
     "p_movie-review_sum": "موقع جامعي لمراجعات الأفلام بحزمة LAMP على خادم أوبونتو مُدار بـ Kubernetes مع أتمتة تهيئة قاعدة البيانات وتنسيق فروع Git.",
     "p_movie-review_cv": "بناء موقع مراجعات أفلام بحزمة LAMP على Ubuntu VM بـ Kubernetes مع أتمتة تهيئة القاعدة وإدارة دمج Git وتصحيح الأخطاء.",
     "p_movie-review_d1": "طُوّر بحزمة LAMP على خادم Ubuntu مُدار بـ Kubernetes، مع إنشاء سكربت PHP لأتمتة تهيئة وزرع البيانات.",
-    "p_movie-review_d2": "تولي إرشاد الفريق في NetBeans وتنسيق فروع ودمج GitHub وتصحيح الأخطاء البرمجية."
+    "p_movie-review_d2": "تولي إرشاد الفريق في NetBeans وتنسيق فروع ودمج GitHub وتصحيح الأخطاء البرمجية.",
+    "e404_title": "الصفحة غير موجودة",
+    "e404_desc": "قد تكون الصفحة التي تبحث عنها قد نُقلت أو حُذفت."
 };
   var EN = {};
   var root = document.documentElement;
